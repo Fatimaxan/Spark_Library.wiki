@@ -4,7 +4,7 @@
 
 ---
 ## Microcontroller
-![](../Images/SPARK.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/SPARK.png)
 
 ### 🌟 What is this board, and what is it used for?
 This is a **Microcontroller**, think of it like a power strip for electronic parts! You can plug in cool things like lights, buttons, or sensors without needing to do any wiring or soldering. It helps you build projects easily—just plug and play!
