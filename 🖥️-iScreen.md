@@ -2,7 +2,7 @@ This library is already documented in the [MicroBlocks Wiki](https://wiki.microb
 
 ---
 
-![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/SPARK ASSETS.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/SPARK_ASSETS.png)
 
 ## ✏️ Examples
 
