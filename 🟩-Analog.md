@@ -16,10 +16,10 @@ Analog sensors read these changing values from the physical world and convert th
 
 ### Module 01: Film Pressure Sensor
 
-![](../Images/6.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/6.png)
 
 #### Block:
-![](../Images/10.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/10.png)
 
 This sensor reads **pressure**. When you press on it, it gives a higher value based on how strong the pressure is.
 
@@ -27,10 +27,10 @@ This sensor reads **pressure**. When you press on it, it gives a higher value ba
 
 ### Module 02: Photoresistor
 
-![](../Images/7.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/7.png)
 
 #### Block:
-![](../Images/11.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/11.png)
 
 This sensor reads **light**. The brighter the light, the higher the value it gives.
 
@@ -38,10 +38,10 @@ This sensor reads **light**. The brighter the light, the higher the value it giv
 
 ### Module 03: Potentiometer
 
-![](../Images/8.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/8.png)
 
 #### Block:
-![](../Images/12.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/12.png)
 
 This sensor reads **rotation or position**. Turning the knob changes the value, making it useful for adjusting brightness, speed, or volume.
 
@@ -49,10 +49,10 @@ This sensor reads **rotation or position**. Turning the knob changes the value, 
 
 ### Module 04: Steam Sensor
 
-![](../Images/9.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/9.png)
 
 #### Block:
-![](../Images/13.png)
+![](https://github.com/Fatimaxan/Spark_Library/blob/main/Images/13.png)
 
 This sensor reads **moisture in the air** (humidity). It's useful in weather stations or projects that detect steam or damp environments.
 
